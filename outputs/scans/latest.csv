@@ -1,4 +1,4 @@
 symbol,name,ticker,listing_date,ipo_age_days,scan_date,last_close,ma20,ma50,ma150,avg_value_cr,volume_ratio,return_percent,benchmark_return_percent,effective_lookback_days,rs_percent,atr_percent,distance_from_55d_high_percent,score,setup_notes,passes
-OMPOWER,Om Power,OMPOWER.NS,2026-04-17,217,2026-11-20,141.15,128.99,150.19,,7.12,2.79,-18.11,9.29,42,-27.4,6.3,-19.66,55,price above 20 DMA; volume expansion; liquid enough; volatility acceptable,False
-POWERICA,Powerica,POWERICA.NS,2026-04-02,232,2026-11-20,495.5,489.7,539.41,534.78,8.05,0.81,-14.02,9.29,42,-23.31,4.54,-18.93,35,price above 20 DMA; liquid enough; volatility acceptable,False
-CMPDI,Central Mine Planning,CMPDI.NS,2026-03-30,235,2026-11-20,178.55,184.15,199.05,221.1,19.78,0.89,-16.32,9.29,42,-25.6,4.12,-26.38,20,liquid enough; volatility acceptable,False
+OMPOWER,Om Power,OMPOWER.NS,2026-04-17,220,2026-11-23,133.75,128.97,149.46,,7.14,2.86,-21.55,10.19,42,-31.75,6.87,-23.87,55,price above 20 DMA; volume expansion; liquid enough; volatility acceptable,False
+CMPDI,Central Mine Planning,CMPDI.NS,2026-03-30,238,2026-11-23,180.16,183.97,197.88,221.18,19.67,0.89,-13.71,10.19,42,-23.9,3.7,-25.72,20,liquid enough; volatility acceptable,False
+POWERICA,Powerica,POWERICA.NS,2026-04-02,235,2026-11-23,482.25,487.35,538.81,535.18,7.43,0.78,-15.11,10.19,42,-25.3,4.37,-21.1,20,liquid enough; volatility acceptable,False
