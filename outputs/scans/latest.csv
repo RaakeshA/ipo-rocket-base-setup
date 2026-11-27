@@ -1,3 +1,3 @@
 symbol,name,ticker,listing_date,ipo_age_days,scan_date,last_close,ma20,ma50,ma150,avg_value_cr,volume_ratio,return_percent,benchmark_return_percent,effective_lookback_days,rs_percent,atr_percent,distance_from_55d_high_percent,score,setup_notes,passes
-OMPOWER,Om Power,OMPOWER.NS,2026-04-17,223,2026-11-26,133.69,130.26,148.04,167.66,6.9,2.8,-21.54,10.12,42,-31.66,6.5,-23.9,55,price above 20 DMA; volume expansion; liquid enough; volatility acceptable,False
-POWERICA,Powerica,POWERICA.NS,2026-04-02,238,2026-11-26,480.2,485.03,536.28,535.73,6.43,0.51,-15.88,10.12,42,-26.0,4.6,-21.43,20,liquid enough; volatility acceptable,False
+OMPOWER,Om Power,OMPOWER.NS,2026-04-17,224,2026-11-27,134.28,130.5,147.37,167.2,6.92,2.75,-19.12,12.23,42,-31.36,6.61,-23.57,55,price above 20 DMA; volume expansion; liquid enough; volatility acceptable,False
+POWERICA,Powerica,POWERICA.NS,2026-04-02,239,2026-11-27,479.9,483.41,534.37,535.89,6.32,0.52,-14.74,12.23,42,-26.97,4.43,-21.48,20,liquid enough; volatility acceptable,False
