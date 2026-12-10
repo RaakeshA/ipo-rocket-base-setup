@@ -1,2 +1,2 @@
 symbol,name,ticker,listing_date,ipo_age_days,scan_date,last_close,ma20,ma50,ma150,avg_value_cr,volume_ratio,return_percent,benchmark_return_percent,effective_lookback_days,rs_percent,atr_percent,distance_from_55d_high_percent,score,setup_notes,passes
-OMPOWER,Om Power,OMPOWER.NS,2026-04-17,235,2026-12-08,137.37,133.71,143.0,164.34,6.85,0.4,-10.51,13.81,42,-24.32,6.41,-20.31,35,price above 20 DMA; liquid enough; volatility acceptable,False
+OMPOWER,Om Power,OMPOWER.NS,2026-04-17,237,2026-12-10,137.15,134.27,142.33,163.96,6.78,0.35,-17.25,14.74,42,-32.0,6.2,-20.43,35,price above 20 DMA; liquid enough; volatility acceptable,False
